@@ -111,6 +111,18 @@ export function HeroSection({ onOpenAssistant }: HeroSectionProps) {
             className="lg:col-span-5"
           >
             <div className="relative rounded-3xl border border-slate-200/80 bg-white/85 p-6 shadow-glass backdrop-blur-xl dark:border-slate-800/80 dark:bg-slate-900/75 dark:shadow-glass-dark">
+              <div className="mb-5 overflow-hidden rounded-2xl border border-slate-200/70 bg-slate-950 dark:border-slate-800">
+                <video
+                  src="/video-presentacion.mp4"
+                  controls
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  className="aspect-video w-full object-cover"
+                />
+              </div>
+
               <div className="flex flex-col items-center text-center">
                 <div className="relative h-36 w-36 overflow-hidden rounded-full border-2 border-primary/20 bg-white p-1 shadow-md dark:border-accent/30">
                   <img

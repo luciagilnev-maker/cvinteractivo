@@ -112,14 +112,12 @@ export function HeroSection({ onOpenAssistant }: HeroSectionProps) {
           >
             <div className="relative rounded-3xl border border-slate-200/80 bg-white/85 p-6 shadow-glass backdrop-blur-xl dark:border-slate-800/80 dark:bg-slate-900/75 dark:shadow-glass-dark">
               <div className="mb-5 overflow-hidden rounded-2xl border border-slate-200/70 bg-slate-950 dark:border-slate-800">
-                <video
-                  src="/video-presentacion.mp4"
-                  controls
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  className="aspect-video w-full object-cover"
+                <iframe
+                  src="https://www.youtube.com/embed/kaRPZkFE4Sk"
+                  title="Vídeo de presentación de Lucia Gil Nevado"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  className="aspect-video w-full"
                 />
               </div>
 

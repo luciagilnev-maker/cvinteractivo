@@ -33,7 +33,7 @@ export function HeroSection({ onOpenAssistant }: HeroSectionProps) {
         className="pointer-events-none absolute -bottom-24 right-1/4 h-80 w-80 rounded-full bg-accent/10 blur-3xl dark:bg-accent/15"
       />
 
-      <div className="relative mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+      <div className="relative mx-auto max-w-6xl px-4 pt-6 pb-10 sm:px-6 sm:pt-8 sm:pb-12 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-12">
           {/* Left column */}
           <motion.div

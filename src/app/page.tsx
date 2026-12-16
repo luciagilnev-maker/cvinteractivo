@@ -7,6 +7,7 @@ import { ExperienceSection } from "@/components/ExperienceSection";
 import { EducationSection } from "@/components/EducationSection";
 import { SkillsSection } from "@/components/SkillsSection";
 import { ProjectsSection } from "@/components/ProjectsSection";
+import { AssistantSection } from "@/components/AssistantSection";
 
 export default function Home() {
   const handleOpenAssistant = () => {
@@ -26,6 +27,7 @@ export default function Home() {
         <EducationSection />
         <SkillsSection />
         <ProjectsSection />
+        <AssistantSection />
       </main>
     </div>
   );

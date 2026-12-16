@@ -1,0 +1,303 @@
+{
+  "meta": {
+    "sourceDocument": "CV Lucia Gil Com_8641.pdf",
+    "strictTruthPolicy": "Toda la información de esta web y del asistente de IA proviene exclusivamente de este JSON basado en el CV oficial de Lucia Gil Nevado."
+  },
+  "personal": {
+    "name": "Lucia Gil Nevado",
+    "headline": "Data Science & Marketing Student",
+    "subheadline": "Transformando datos en decisiones de negocio.",
+    "summary": "Graduada en Marketing y estudiante de último curso de Data Science, con experiencia en atención al cliente, venta y trabajo en equipo, y una base analítica para entender los resultados comerciales.",
+    "location": "Madrid",
+    "phone": "609 623 111",
+    "email": "luciagilnev@gmail.com",
+    "linkedinUrl": "https://www.linkedin.com/in/lucgilnev",
+    "linkedinDisplay": "www.linkedin.com/in/lucgilnev",
+    "photoPath": "/images/lucia-profile.png",
+    "cvPdfPath": "/cv/CV-Lucia-Gil-Nevado.pdf"
+  },
+  "experience": [
+    {
+      "id": "mutua-madrilena",
+      "company": "Mutua Madrileña",
+      "role": "Becaria – Área de Peritación de Hogar",
+      "period": "Actualidad",
+      "isCurrent": true,
+      "category": "Datos y Operaciones",
+      "responsibilities": [
+        "Asignación de peritaciones (vídeo y presencial)",
+        "Extracción y análisis de datos",
+        "Presentaciones para seguimiento",
+        "Elaboración de materiales para formación interna"
+      ],
+      "competencies": [
+        "Extracción y análisis de datos",
+        "Presentaciones para seguimiento",
+        "Análisis de datos aplicados a negocio",
+        "Formación interna",
+        "Orientación a resultados"
+      ]
+    },
+    {
+      "id": "telefonica-espana",
+      "company": "Telefónica de España",
+      "role": "Becaria en Telefónica de España / Investigación Comercial",
+      "period": "ENE - JUN 2026",
+      "isCurrent": false,
+      "category": "Data & Investigación Comercial",
+      "responsibilities": [
+        "Análisis de mercado de terminales con datos internos y externos",
+        "Elaboración de informes para la toma de decisiones",
+        "Participación en estudios de mercado y análisis de datos",
+        "Elaboración de dashboard con Power BI"
+      ],
+      "competencies": [
+        "Power BI",
+        "Reporting / Elaboración de informes",
+        "Investigación comercial",
+        "Análisis de datos aplicados a negocio",
+        "Gestión de KPIs"
+      ]
+    },
+    {
+      "id": "falling-leaves",
+      "company": "Falling Leaves",
+      "role": "Azafata Falling Leaves",
+      "period": "2022-2024",
+      "isCurrent": false,
+      "category": "Eventos y Marketing",
+      "responsibilities": [
+        "Atención y recepción de asistentes, promoción de producto y captación de leads en eventos."
+      ],
+      "competencies": [
+        "Atención al cliente",
+        "Promoción de producto",
+        "Captación de leads",
+        "Trabajo en equipo y colaboración"
+      ]
+    },
+    {
+      "id": "draga-marketing",
+      "company": "Draga Marketing",
+      "role": "Comercial Draga Marketing. Venta telefónica",
+      "period": "2022",
+      "isCurrent": false,
+      "category": "Comercial y Ventas",
+      "responsibilities": [
+        "Venta telefónica de productos energéticos. Comunicación, trato con el cliente, cierre de ventas."
+      ],
+      "competencies": [
+        "Venta",
+        "Atención al cliente",
+        "Comunicación",
+        "Orientación a resultados"
+      ]
+    },
+    {
+      "id": "monitora-extraescolares",
+      "company": "Varios centros educativos",
+      "role": "Monitora de actividades extraescolares y tiempo libre",
+      "period": "2022-2026",
+      "isCurrent": false,
+      "category": "Docencia y Deporte",
+      "responsibilities": [
+        "Monitora de actividades extraescolares (gimnasia rítmica, danza y predeporte) en varios centros educativos."
+      ],
+      "competencies": [
+        "Trabajo en equipo y colaboración",
+        "Adaptabilidad",
+        "Orientación a resultados"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "data-science-esic",
+      "title": "Título Superior en Data Science",
+      "institution": "ESIC University",
+      "period": "En curso",
+      "focus": "Data Science"
+    },
+    {
+      "id": "grado-marketing-esic",
+      "title": "Grado en Marketing",
+      "institution": "ESIC University",
+      "period": "2022-2026",
+      "focus": "Marketing"
+    },
+    {
+      "id": "diploma-dual",
+      "title": "Bachillerato / Diploma Dual American High School",
+      "institution": "Colegio San Gabriel / Academica International Studios",
+      "period": "2020-2022",
+      "focus": "Formación Internacional"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "blockchain-web3",
+      "title": "Blockchain, metaverso y web 3.0",
+      "institution": "ESIC University"
+    },
+    {
+      "id": "microsoft-office",
+      "title": "Microsoft Office",
+      "institution": null
+    }
+  ],
+  "skills": {
+    "highlighted": [
+      {
+        "id": "power-bi",
+        "name": "Power BI",
+        "cvLabel": "Power BI",
+        "group": "BI & Datos",
+        "cvSources": ["Habilidades", "Experiencia · Telefónica de España"]
+      },
+      {
+        "id": "excel-avanzado",
+        "name": "Excel Avanzado",
+        "cvLabel": "Excel avanzado",
+        "group": "BI & Datos",
+        "cvSources": ["Habilidades"]
+      },
+      {
+        "id": "reporting",
+        "name": "Reporting",
+        "cvLabel": "Reporting / Elaboración de informes",
+        "group": "BI & Datos",
+        "cvSources": ["Habilidades", "Experiencia · Telefónica de España"]
+      },
+      {
+        "id": "kpi-analysis",
+        "name": "KPI Analysis",
+        "cvLabel": "Gestión de KPIs",
+        "group": "Analítica de Negocio",
+        "cvSources": ["Habilidades"]
+      },
+      {
+        "id": "investigacion-mercado",
+        "name": "Investigación de mercado",
+        "cvLabel": "Investigación Comercial / Estudios de mercado",
+        "group": "Marketing & Mercado",
+        "cvSources": ["Experiencia · Telefónica de España"]
+      },
+      {
+        "id": "data-analysis",
+        "name": "Data Analysis",
+        "cvLabel": "Análisis de datos aplicados a negocio / Extracción y análisis de datos",
+        "group": "BI & Datos",
+        "cvSources": [
+          "Habilidades",
+          "Experiencia · Mutua Madrileña",
+          "Experiencia · Telefónica de España"
+        ]
+      },
+      {
+        "id": "presentaciones",
+        "name": "Presentaciones",
+        "cvLabel": "Presentaciones para seguimiento",
+        "group": "Analítica de Negocio",
+        "cvSources": ["Experiencia · Mutua Madrileña"]
+      },
+      {
+        "id": "microsoft-office",
+        "name": "Microsoft Office",
+        "cvLabel": "Microsoft Office",
+        "group": "Herramientas",
+        "cvSources": ["Certificados Profesionales"]
+      },
+      {
+        "id": "palantir",
+        "name": "Palantir",
+        "cvLabel": "Palantir",
+        "group": "BI & Datos",
+        "cvSources": ["Habilidades"]
+      }
+    ],
+    "verbatimList": {
+      "technicalAndAnalytical": [
+        "Power BI",
+        "Excel avanzado",
+        "Gestión de KPIs",
+        "Reporting / Elaboración de informes",
+        "Palantir",
+        "Análisis de datos aplicados a negocio"
+      ],
+      "commercialAndInterpersonal": [
+        "Atención al cliente",
+        "Venta",
+        "Trabajo en equipo y colaboración",
+        "Orientación a resultados",
+        "Adaptabilidad"
+      ]
+    }
+  },
+  "projects": [
+    {
+      "id": "dashboard-telefonica",
+      "title": "Dashboard Comercial en Telefónica",
+      "organization": "Telefónica de España",
+      "area": "Investigación Comercial",
+      "period": "ENE - JUN 2026",
+      "description": "Elaboración de dashboard con Power BI e informes para la toma de decisiones dentro del área de Investigación Comercial.",
+      "documentedEvidence": [
+        "Elaboración de dashboard con Power BI",
+        "Elaboración de informes para la toma de decisiones"
+      ],
+      "tags": ["Power BI", "Reporting / Elaboración de informes", "Investigación Comercial"]
+    },
+    {
+      "id": "investigacion-terminales",
+      "title": "Investigación de Mercado de Terminales",
+      "organization": "Telefónica de España",
+      "area": "Investigación Comercial",
+      "period": "ENE - JUN 2026",
+      "description": "Análisis de mercado de terminales combinando datos internos y externos y participación en estudios de mercado y análisis de datos.",
+      "documentedEvidence": [
+        "Análisis de mercado de terminales con datos internos y externos",
+        "Participación en estudios de mercado y análisis de datos"
+      ],
+      "tags": ["Estudios de mercado", "Datos internos y externos", "Análisis de datos"]
+    },
+    {
+      "id": "analisis-mutua",
+      "title": "Análisis de Datos en Mutua Madrileña",
+      "organization": "Mutua Madrileña",
+      "area": "Área de Peritación de Hogar",
+      "period": "Actualidad",
+      "description": "Extracción y análisis de datos, elaboración de presentaciones para seguimiento, asignación de peritaciones (vídeo y presencial) y materiales para formación interna.",
+      "documentedEvidence": [
+        "Extracción y análisis de datos",
+        "Presentaciones para seguimiento",
+        "Asignación de peritaciones (vídeo y presencial)",
+        "Elaboración de materiales para formación interna"
+      ],
+      "tags": ["Extracción y análisis de datos", "Presentaciones", "Peritación de Hogar"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Español",
+      "level": "Nativo"
+    },
+    {
+      "language": "Inglés",
+      "level": "B2"
+    }
+  ],
+  "othersAndAchievements": [
+    {
+      "id": "gimnasia-ritmica",
+      "title": "Gimnasta de rítmica a nivel nacional",
+      "period": "Más de 10 años",
+      "description": "Gimnasta de rítmica a nivel nacional durante más de 10 años, conjuntos e individual, experiencia que me ha permitido desarrollar habilidades clave como trabajo en equipo, compromiso, disciplina y capacidad para trabajar bajo presión para alcanzar resultados."
+    },
+    {
+      "id": "estancia-ef",
+      "title": "Estancia de verano en EE.UU. con EF",
+      "period": "2021",
+      "description": "Estancia de verano en 2021 en EE.UU, en residencia de estudiantes con EF."
+    }
+  ]
+}
